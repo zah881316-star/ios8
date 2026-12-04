@@ -1,6 +1,7 @@
 workflows:
   android-workflow:
     name: Android Workflow
+    instance_type: linux_x2
     max_build_duration: 60
     scripts:
       - name: Build Android APK
@@ -8,4 +9,3 @@ workflows:
           gradle assembleDebug
     artifacts:
       - app/build/outputs/**/*.apk
-
